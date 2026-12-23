@@ -101,6 +101,7 @@
     "LITE"
   ],
   "seen_signal_ids": [
+    "AMD:1795109400000:LONG:555.01000977:467.95012325",
     "AMD:1795109400000:LONG:555.01000977:467.95012326",
     "AMD:1795109400000:LONG:555.01000977:467.95012329",
     "AMD:1795109400000:LONG:555.01000977:467.95012332",
@@ -2585,6 +2586,25 @@
       "tp1": 660.8487854003906,
       "tp2": 778.447256286621,
       "risk": 87.05988607631684,
+      "wave2_retracement": 0.6486982435561697,
+      "abc_b_retracement": 0.6564755798680618,
+      "abc_c_to_a": 0.7440535711644952,
+      "validation_eligible": true,
+      "status": "CANCELLED",
+      "entry_t": null,
+      "r": null,
+      "reason": "C_LOW_BROKEN_BEFORE_ENTRY",
+      "valid_until": 1795455000000
+    },
+    "AMD:1795109400000:LONG:555.01000977:467.95012325": {
+      "id": "AMD:1795109400000:LONG:555.01000977:467.95012325",
+      "symbol": "AMD",
+      "activation": 1795109400000,
+      "entry": 555.010009765625,
+      "sl": 467.95012324765764,
+      "tp1": 660.8487854003906,
+      "tp2": 778.447256286621,
+      "risk": 87.05988651796736,
       "wave2_retracement": 0.6486982435561697,
       "abc_b_retracement": 0.6564755798680618,
       "abc_c_to_a": 0.7440535711644952,
@@ -5164,10 +5184,34 @@
       "exit_t": null,
       "reason": "C_LOW_BROKEN_BEFORE_ENTRY",
       "r": null
+    },
+    {
+      "time": "2026-12-23T23:50:03.219000+00:00",
+      "type": "SIGNAL_NEW",
+      "signal_id": "AMD:1795109400000:LONG:555.01000977:467.95012325",
+      "symbol": "AMD",
+      "validation_eligible": true,
+      "activation": "2026-11-19T17:30:00+00:00",
+      "entry": 555.010009765625,
+      "sl": 467.95012324765764,
+      "tp1": 660.8487854003906,
+      "tp2": 778.447256286621
+    },
+    {
+      "time": "2026-12-23T23:50:03.220000+00:00",
+      "type": "CANCELLED",
+      "signal_id": "AMD:1795109400000:LONG:555.01000977:467.95012325",
+      "symbol": "AMD",
+      "validation_eligible": true,
+      "entry_t": null,
+      "fill": null,
+      "exit_t": null,
+      "reason": "C_LOW_BROKEN_BEFORE_ENTRY",
+      "r": null
     }
   ],
   "summary": {
-    "signals": 70,
+    "signals": 71,
     "entries": 58,
     "closed": 58,
     "total_r": 94.15459465827317,
